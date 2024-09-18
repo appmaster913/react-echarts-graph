@@ -54,8 +54,9 @@ Thumbs.db
 
 # IDEs and Editors (both frontend and backend)
 .idea/
-.vscode/
 *.swp
 *.swo
 *.sublime-workspace
 .aider*
+config.bat
+node_modules
